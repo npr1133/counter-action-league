@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Leaderboard</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: url("anime-style-mountains-landscape_23-2151135322.avif") no-repeat center center fixed; background-size: cover; }
+  header, footer { background: #222; color: #fff; padding: 10px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; }
+  nav a { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 4px; }
+  nav a:hover { background: #666; color: #e0e0e0; }
+  main { padding: 20px; max-width: 800px; width: 100%; margin: 0 auto; flex: 1; background: rgba(230, 230, 230, 0.75); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #666; padding: 8px; text-align: left; }
+  @media (max-width: 768px) {
+    main { padding: 15px; }
+  }
+  @media (max-width: 480px) {
+    nav { gap: 4px; font-size: 14px; }
+    input, select, textarea, button { width: 100%; margin-bottom: 8px; padding: 8px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a> <a href="register.html">Register</a> <a href="players.html">Players</a>
+      <a href="teams.html">Teams</a> <a href="schedule.html">Schedule</a> <a href="bracket.html">Bracket</a>
+      <a href="scores.html">Scores</a> <a href="leaderboard.html">Leaderboard</a> <a href="rules.html">Rules</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Leaderboard</h1>
+    <table>
+      <thead>
+        <tr><th>Rank</th><th>Team</th><th>Wins</th><th>Losses</th><th>Points</th></tr>
+      </thead>
+      <tbody id="leaderboard-body"></tbody>
+    </table>
+  </main>
+  <footer>&copy; 2026 Counter Action League</footer>
+  <script src="script.js"></script>
+</body>
+</html>
