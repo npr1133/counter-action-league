@@ -4,31 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teams</title>
-  <style>
-  * { box-sizing: border-box; }
-  body { font-family: Arial, sans-serif; margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: url("anime-style-mountains-landscape_23-2151135322.avif") no-repeat center center fixed; background-size: cover; }
-  header, footer { background: #222; color: #fff; padding: 10px; }
-  nav { display: flex; flex-wrap: wrap; gap: 6px; }
-  nav a { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 4px; }
-  nav a:hover { background: #666; color: #e0e0e0; }
-  main { padding: 20px; max-width: 800px; width: 100%; margin: 0 auto; flex: 1; background: rgba(230, 230, 230, 0.75); }
-  table { width: 100%; border-collapse: collapse; }
-  th, td { border: 1px solid #666; padding: 8px; text-align: left; }
-  @media (max-width: 768px) {
-    main { padding: 15px; }
-  }
-  @media (max-width: 480px) {
-    nav { gap: 4px; font-size: 14px; }
-    input, select, textarea, button { width: 100%; margin-bottom: 8px; padding: 8px; }
-    table { display: block; overflow-x: auto; }
-  }
-</style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
     <nav>
       <a href="index.html">Home</a> <a href="register.html">Register</a> <a href="players.html">Players</a>
-      <a href="teams.html">Teams</a> <a href="schedule.html">Schedule</a> <a href="bracket.html">Bracket</a>
+      <a href="teams.html" class="active">Teams</a> <a href="schedule.html">Schedule</a> <a href="bracket.html">Bracket</a>
       <a href="scores.html">Scores</a> <a href="leaderboard.html">Leaderboard</a> <a href="rules.html">Rules</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -36,14 +18,13 @@
   <main>
     <h1>Teams</h1>
     <p id="team-msg"></p>
-    <form id="create-team-form">
+    <form id="team-form">
       <input type="text" id="team-name" placeholder="Team Name" required>
       <button type="submit">Create Team</button>
     </form>
-    <hr>
-    <form id="assign-player-form">
-      <select id="select-player"></select>
-      <select id="select-team"></select>
+    <form id="assign-form">
+      <select id="assign-player"></select>
+      <select id="assign-team"></select>
       <button type="submit">Assign Player</button>
     </form>
     <hr>
