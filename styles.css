@@ -21,6 +21,7 @@ header, footer {
 }
 
 footer {
+  margin-top: auto;
   border-bottom: none;
   border-top: 1px solid #30363d;
   text-align: center;
@@ -54,8 +55,7 @@ main {
   padding: 24px;
   max-width: 850px;
   width: 95%;
-  margin: 20px auto;
-  flex: 1;
+  margin: 24px auto;
   background: rgba(22, 27, 34, 0.91);
   border: 1px solid #30363d;
   border-radius: 8px;
@@ -100,16 +100,22 @@ hr {
 }
 
 input, select, textarea, button {
-  padding: 8px 12px;
+  padding: 10px 14px;
   margin-bottom: 8px;
-  border: 1px solid #30363d;
-  border-radius: 4px;
+  border: 2px solid #484f58;
+  border-radius: 8px;
   font-size: 14px;
+  font-weight: bold;
 }
 
 input, select, textarea {
   background: #0d1117;
   color: #e6edf3;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #8b949e;
+  font-weight: bold;
 }
 
 input:focus, select:focus, textarea:focus {
@@ -127,6 +133,36 @@ button {
 
 button:hover {
   background: #388bfd;
+}
+
+/* Clean stacked card layout for all forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 520px;
+  background: #1c232d;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+form br {
+  display: none;
+}
+
+form > input,
+form > select,
+form > textarea,
+form > button {
+  width: 100%;
+  margin-bottom: 0;
+  padding: 10px 14px;
+}
+
+form > button {
+  margin-top: 4px;
 }
 
 table {
@@ -276,12 +312,12 @@ th {
 
 /* Schedule Calendar */
 .calendar-box {
-  background: #1c232d;
+  background: #0d1117;
   border: 1px solid #30363d;
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 12px;
-  margin: 10px 0;
-  max-width: 360px;
+  margin: 0;
+  max-width: 100%;
 }
 
 .calendar-grid {
@@ -295,7 +331,8 @@ th {
   padding: 6px;
   margin-bottom: 0;
   border: 1px solid #30363d;
-  background: #0d1117;
+  border-radius: 6px;
+  background: #1c232d;
   color: #e6edf3;
 }
 
